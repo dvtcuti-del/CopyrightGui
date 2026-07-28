@@ -1,0 +1,6 @@
+{
+  "name": "CopyrightGuard - Đăng ký & Xác minh Bản quyền Hình ảnh",
+  "description": "Nền tảng LegalTech chuyên nghiệp dành cho việc đăng ký, bảo vệ, xác minh và quản lý bản quyền tác phẩm hình ảnh và tài sản kỹ thuật số.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
